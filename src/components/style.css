@@ -1,0 +1,79 @@
+
+
+
+.home-container {
+    background: linear-gradient(to right, #e4a1c0, #93b5e1); /* نفس ألوان الصورة */
+    min-height: 100vh;
+    padding: 50px 10%;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .content-wrapper {
+    width: 100%;
+    max-width: 900px;
+  }
+  
+  /* 2. تنسيق الفورم */
+  .product-form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+    margin-bottom: 40px;
+  }
+  
+  .product-form label {
+    font-size: 14px;
+    color: #444;
+    margin-top: 5px;
+  }
+  
+  .product-form input {
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    box-sizing: border-box; /* عشان الـ padding ميخرجش بره العرض */
+  }
+  
+  /* 3. زرار الإضافة الأسود */
+  .add-btn {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    width: fit-content;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+  
+  /* 4. الجدول الأبيض */
+  .product-table {
+    width: 100%;
+    background: white;
+    border-collapse: collapse;
+    margin-top: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+  
+  .product-table th {
+    text-align: left;
+    padding: 15px;
+    border-bottom: 2px solid #eee;
+    background-color: #fafafa;
+  }
+  
+  .product-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+  }
+  
+  /* ألوان الزراير */
+  .edit-btn { background: #ffc107; border: none; padding: 5px 10px; border-radius: 3px; cursor: pointer; margin-right: 5px; }
+  .delete-btn { background: #ff4d4d; color: white; border: none; padding: 5px 10px; border-radius: 3px; cursor: pointer; }
